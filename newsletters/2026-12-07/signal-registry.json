@@ -1,0 +1,1932 @@
+{
+  "edicion": "2026-12-07",
+  "periodo_cubierto": "2026-11-30 a 2026-12-06",
+  "nota_cobertura": "Esta edición procesa CERO observaciones nuevas, por quinta edición consecutiva. Ambas bases de Airtable ('futuro-trabajo' y 'futuro-trabajo-2') siguen sin una sola observación con fecha de captura posterior al 2 de noviembre de 2026, ahora hace 35 días (cinco semanas completas). El total de registros de la bandeja 'futuro-trabajo-2' (1.019) es idéntico, byte a byte, en las cinco verificaciones semanales consecutivas realizadas desde que se detectó el vacío el 16 de noviembre. No se actualiza el contenido sustantivo de ninguna señal; solo se incrementa mecánicamente 'semanas_sin_evidencia_nueva'. Esta semana ese incremento mecánico produce el hito más visible hasta ahora: las dos últimas señales débiles que seguían en estado 'emergente' (resistencia directa a robots, efecto bumerán) cruzan a 'latente', y dos señales que ya estaban en 'latente' (robots-soldado del Pentágono, 'IA performativa') cruzan a 'muerta'. Como consecuencia, el registro se queda sin ninguna señal débil activa: las 16 señales débiles están ahora en 'latente' o 'muerta', ninguna en 'emergente'. No se trata de que estos fenómenos hayan desaparecido: es el mismo efecto mecánico del vacío de datos, ya documentado en las cuatro ediciones anteriores, llegando finalmente a cubrir la totalidad de la capa de señales débiles del registro.",
+  "senales": [
+    {
+      "id_senal": "S-01",
+      "nombre_corto": "Bifurcación laboral júnior/sénior",
+      "primera_aparicion": "2026-08-24",
+      "cluster_origen": "Mercado laboral",
+      "estado_actual": "consolidada",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-08-31",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-07",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-666",
+        "VTC-675",
+        "VTC-747",
+        "VTC-788",
+        "VTC-809",
+        "VTC-835",
+        "VTC-881",
+        "VTC-901",
+        "VTC-957",
+        "VTC-999",
+        "VTC-1082",
+        "VTC-1079",
+        "VTC-1062",
+        "VTC-1060",
+        "VTC-1118",
+        "VTC-1274",
+        "VTC-1222",
+        "VTC-1219",
+        "VTC-1171",
+        "VTC-1279",
+        "VTC-1428",
+        "VTC-1299",
+        "VTC-1351",
+        "VTC-1362",
+        "VTC-1358",
+        "VTC-1551",
+        "VTC-1460",
+        "VTC-1479",
+        "VTC-1457",
+        "VTC-1645",
+        "VTC-1647",
+        "VTC-1726",
+        "VTC-1748",
+        "VTC-1825",
+        "VTC-1827",
+        "VTC-1829",
+        "VTC-1859",
+        "VTC-1923",
+        "VTC-1953",
+        "VTC-1958",
+        "VTC-1945",
+        "VTC-1979",
+        "VTC-1982",
+        "VTC-2006",
+        "VTC-2007",
+        "VTC-2011",
+        "VTC-2014",
+        "VTC-2017",
+        "VTC-2019"
+      ],
+      "ultima_evidencia_fecha": "2026-11-02",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-02",
+      "nombre_corto": "Gobernanza rebasada por la adopción",
+      "primera_aparicion": "2026-08-24",
+      "cluster_origen": "Organización y gobernanza",
+      "estado_actual": "consolidada",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-08-31",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-07",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-690",
+        "VTC-692",
+        "VTC-693",
+        "VTC-773",
+        "VTC-837",
+        "VTC-839",
+        "VTC-865",
+        "VTC-995",
+        "VTC-1008",
+        "VTC-1026",
+        "VTC-1027",
+        "VTC-1089",
+        "VTC-1095",
+        "VTC-1065",
+        "VTC-1074",
+        "VTC-1226",
+        "VTC-1243",
+        "VTC-1225",
+        "VTC-1141",
+        "VTC-1311",
+        "VTC-1416",
+        "VTC-1339",
+        "VTC-1606",
+        "VTC-1475",
+        "VTC-1489",
+        "VTC-1678",
+        "VTC-1707",
+        "VTC-1773",
+        "VTC-1781",
+        "VTC-1824",
+        "VTC-1862",
+        "VTC-1947",
+        "VTC-1999"
+      ],
+      "ultima_evidencia_fecha": "2026-11-01",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-03",
+      "nombre_corto": "Robótica China como infraestructura estatal",
+      "primera_aparicion": "2026-08-24",
+      "cluster_origen": "Robotización física",
+      "estado_actual": "consolidada",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-08-31",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-07",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-661",
+        "VTC-750",
+        "VTC-768",
+        "VTC-780",
+        "VTC-800",
+        "VTC-816",
+        "VTC-827",
+        "VTC-910",
+        "VTC-975",
+        "VTC-994",
+        "VTC-1071",
+        "VTC-1089",
+        "VTC-1236",
+        "VTC-1215",
+        "VTC-1148",
+        "VTC-1287",
+        "VTC-1314",
+        "VTC-1486",
+        "VTC-1566",
+        "VTC-1742",
+        "VTC-1774",
+        "VTC-1832"
+      ],
+      "ultima_evidencia_fecha": "2026-10-26",
+      "semanas_sin_evidencia_nueva": 5,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 5ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-04",
+      "nombre_corto": "Respuesta institucional anticipatoria",
+      "primera_aparicion": "2026-08-24",
+      "cluster_origen": "Educación y política pública",
+      "estado_actual": "en_crecimiento",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-08-31",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-745",
+        "VTC-757",
+        "VTC-872",
+        "VTC-924",
+        "VTC-949",
+        "VTC-979",
+        "VTC-1005",
+        "VTC-1020",
+        "VTC-1021",
+        "VTC-1085",
+        "VTC-1121",
+        "VTC-1065",
+        "VTC-1226",
+        "VTC-1266",
+        "VTC-1225",
+        "VTC-1353",
+        "VTC-1426",
+        "VTC-1434",
+        "VTC-1344",
+        "VTC-1606",
+        "VTC-1490",
+        "VTC-1610",
+        "VTC-1720",
+        "VTC-1731",
+        "VTC-1760",
+        "VTC-1761",
+        "VTC-1762",
+        "VTC-1727",
+        "VTC-1944",
+        "VTC-1917",
+        "VTC-1806",
+        "VTC-1997",
+        "VTC-2016"
+      ],
+      "ultima_evidencia_fecha": "2026-11-02",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-05",
+      "nombre_corto": "Redefinición del valor del trabajo humano",
+      "primera_aparicion": "2026-08-31",
+      "cluster_origen": "Naturaleza del trabajo",
+      "estado_actual": "en_crecimiento",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-737",
+        "VTC-761",
+        "VTC-783",
+        "VTC-857",
+        "VTC-866",
+        "VTC-946",
+        "VTC-950",
+        "VTC-987",
+        "VTC-1014",
+        "VTC-1030",
+        "VTC-1032",
+        "VTC-1096",
+        "VTC-1106",
+        "VTC-1091",
+        "VTC-1230",
+        "VTC-1218",
+        "VTC-1249",
+        "VTC-1189",
+        "VTC-1407",
+        "VTC-1336",
+        "VTC-1405",
+        "VTC-1435",
+        "VTC-1614",
+        "VTC-1544",
+        "VTC-1600",
+        "VTC-1638",
+        "VTC-1682",
+        "VTC-1719",
+        "VTC-1758",
+        "VTC-1785",
+        "VTC-1904",
+        "VTC-1938",
+        "VTC-1930",
+        "VTC-1826",
+        "VTC-1980",
+        "VTC-2008",
+        "VTC-2010",
+        "VTC-2015"
+      ],
+      "ultima_evidencia_fecha": "2026-11-02",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-06",
+      "nombre_corto": "Convergencia de riesgo macroeconómico IA",
+      "primera_aparicion": "2026-08-31",
+      "cluster_origen": "Macroeconomía",
+      "estado_actual": "en_crecimiento",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-740",
+        "VTC-746",
+        "VTC-852",
+        "VTC-885",
+        "VTC-913",
+        "VTC-916",
+        "VTC-947",
+        "VTC-974",
+        "VTC-1084",
+        "VTC-1073",
+        "VTC-1242",
+        "VTC-1204",
+        "VTC-1244",
+        "VTC-1331",
+        "VTC-1368",
+        "VTC-1378",
+        "VTC-1360",
+        "VTC-1479",
+        "VTC-1477",
+        "VTC-1523",
+        "VTC-1597",
+        "VTC-1639",
+        "VTC-1708",
+        "VTC-1736",
+        "VTC-1745",
+        "VTC-1750",
+        "VTC-1759",
+        "VTC-1763",
+        "VTC-1766",
+        "VTC-1846",
+        "VTC-1882",
+        "VTC-1940",
+        "VTC-1955",
+        "VTC-1849",
+        "VTC-1937",
+        "VTC-1986",
+        "VTC-2018"
+      ],
+      "ultima_evidencia_fecha": "2026-11-02",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-07",
+      "nombre_corto": "Comercialización global de robótica física",
+      "primera_aparicion": "2026-09-22",
+      "cluster_origen": "Robotización física (pivote desde S-03, ámbito no-China)",
+      "estado_actual": "consolidada",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-805",
+        "VTC-871",
+        "VTC-908",
+        "VTC-959",
+        "VTC-961",
+        "VTC-1024",
+        "VTC-1006",
+        "VTC-1022",
+        "VTC-1007",
+        "VTC-1023",
+        "VTC-1069",
+        "VTC-1050",
+        "VTC-1054",
+        "VTC-1102",
+        "VTC-1104",
+        "VTC-1070",
+        "VTC-1051",
+        "VTC-1103",
+        "VTC-1238",
+        "VTC-1198",
+        "VTC-1199",
+        "VTC-1124",
+        "VTC-1216",
+        "VTC-1197",
+        "VTC-1290",
+        "VTC-1320",
+        "VTC-1444",
+        "VTC-1442",
+        "VTC-1286",
+        "VTC-1594",
+        "VTC-1596",
+        "VTC-1561",
+        "VTC-1628",
+        "VTC-1658",
+        "VTC-1659",
+        "VTC-1667",
+        "VTC-1668",
+        "VTC-1670",
+        "VTC-1710",
+        "VTC-1711",
+        "VTC-1744",
+        "VTC-1949",
+        "VTC-1834",
+        "VTC-1836",
+        "VTC-1948",
+        "VTC-1833",
+        "VTC-1894",
+        "VTC-1988",
+        "VTC-1989",
+        "VTC-1990",
+        "VTC-1991",
+        "VTC-1992"
+      ],
+      "ultima_evidencia_fecha": "2026-11-01",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-08",
+      "nombre_corto": "Carrera armamentista de IA en contratación",
+      "primera_aparicion": "2026-08-24",
+      "cluster_origen": "Selección de personal",
+      "estado_actual": "consolidada",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-08-31",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-665",
+        "VTC-677",
+        "VTC-696",
+        "VTC-714",
+        "VTC-799",
+        "VTC-880",
+        "VTC-904",
+        "VTC-1000",
+        "VTC-1011",
+        "VTC-1015",
+        "VTC-1090",
+        "VTC-1087",
+        "VTC-1093",
+        "VTC-1117",
+        "VTC-1219",
+        "VTC-1239",
+        "VTC-1324",
+        "VTC-1342",
+        "VTC-1573",
+        "VTC-1511",
+        "VTC-1700",
+        "VTC-1703",
+        "VTC-1721",
+        "VTC-1812",
+        "VTC-1936",
+        "VTC-1984",
+        "VTC-2023"
+      ],
+      "ultima_evidencia_fecha": "2026-11-02",
+      "semanas_sin_evidencia_nueva": 4,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 4ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "S-09",
+      "nombre_corto": "Economía del entrenamiento humano de robots",
+      "primera_aparicion": "2026-10-19",
+      "cluster_origen": "Robotización física / naturaleza del trabajo (promovida desde SD-14)",
+      "estado_actual": "en_crecimiento",
+      "fuerza_actual": "Fuerte",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Fuerte"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Fuerte"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1417",
+        "VTC-1346",
+        "VTC-1391",
+        "VTC-1528",
+        "VTC-1554",
+        "VTC-1583",
+        "VTC-1595",
+        "VTC-1562",
+        "VTC-1630",
+        "VTC-1669",
+        "VTC-1671",
+        "VTC-1714",
+        "VTC-1739",
+        "VTC-1801",
+        "VTC-1802",
+        "VTC-1857",
+        "VTC-1890",
+        "VTC-1928"
+      ],
+      "ultima_evidencia_fecha": "2026-10-29",
+      "semanas_sin_evidencia_nueva": 5,
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura). 5ª semana consecutiva sin evidencia propia."
+    },
+    {
+      "id_senal": "SD-01",
+      "nombre_corto": "OpenExecutive (IA sustituye al CEO)",
+      "primera_aparicion": "2026-09-07",
+      "cluster_origen": "Contramovilización tecnológica",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-763"
+      ],
+      "ultima_evidencia_fecha": "2026-09-07",
+      "semanas_sin_evidencia_nueva": 12,
+      "que_la_escalaria": "Adopción fuera de laboratorios Anthropic; mención en audiencias legislativas; réplicas de la herramienta por otros despedidos.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-02",
+      "nombre_corto": "AI Tax and Work Protection Act",
+      "primera_aparicion": "2026-09-07",
+      "cluster_origen": "Regulación fiscal",
+      "estado_actual": "latente",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-752",
+        "VTC-1345",
+        "VTC-1489",
+        "VTC-1504",
+        "VTC-1650",
+        "VTC-1693",
+        "VTC-1666",
+        "VTC-1884"
+      ],
+      "ultima_evidencia_fecha": "2026-10-28",
+      "semanas_sin_evidencia_nueva": 5,
+      "que_la_escalaria": "Cosponsor bipartidista; debate en comité; pilotos estatales similares.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-03",
+      "nombre_corto": "Centro NSF de coadaptación humano-robot",
+      "primera_aparicion": "2026-09-07",
+      "cluster_origen": "I+D pública",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-781"
+      ],
+      "ultima_evidencia_fecha": "2026-09-07",
+      "semanas_sin_evidencia_nueva": 12,
+      "que_la_escalaria": "Publicaciones del centro; nuevos perfiles profesionales reconocidos; réplica en programas Horizon UE.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-04",
+      "nombre_corto": "Plataforma pública china de IA encarnada",
+      "primera_aparicion": "2026-09-07",
+      "cluster_origen": "Robotización física (China)",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-768"
+      ],
+      "ultima_evidencia_fecha": "2026-09-07",
+      "semanas_sin_evidencia_nueva": 12,
+      "que_la_escalaria": "Adopción de la plataforma fuera de China; estándares técnicos compatibles o divergentes con Occidente.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-05",
+      "nombre_corto": "Predicción Musk: 20-30 billones USD/año",
+      "primera_aparicion": "2026-09-07",
+      "cluster_origen": "Macroeconomía",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-07",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-746"
+      ],
+      "ultima_evidencia_fecha": "2026-09-07",
+      "semanas_sin_evidencia_nueva": 12,
+      "que_la_escalaria": "Revisión de la cifra por think tanks económicos serios; inversión estatal/corporativa que la asuma como baseline.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-06",
+      "nombre_corto": "Robots-soldado con financiación privada/Pentágono",
+      "primera_aparicion": "2026-09-22",
+      "cluster_origen": "Robotización física (militar)",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-908",
+        "VTC-1266",
+        "VTC-1344"
+      ],
+      "ultima_evidencia_fecha": "2026-10-06",
+      "semanas_sin_evidencia_nueva": 8,
+      "que_la_escalaria": "Nuevos contratos gubernamentales; entrada de competidores; escrutinio regulatorio sobre uso dual civil/militar.",
+      "nota": "Pasa a estado 'muerta': ocho ediciones consecutivas sin evidencia nueva (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-07",
+      "nombre_corto": "OpenAI Jobs Platform (integración vertical)",
+      "primera_aparicion": "2026-09-22",
+      "cluster_origen": "Educación y política pública",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-949"
+      ],
+      "ultima_evidencia_fecha": "2026-09-17",
+      "semanas_sin_evidencia_nueva": 11,
+      "que_la_escalaria": "Acuerdos con universidades o gobiernos; métricas de adopción; reacción antimonopolio.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-08",
+      "nombre_corto": "El \"impuesto del discernimiento\" (Anthropic)",
+      "primera_aparicion": "2026-09-22",
+      "cluster_origen": "Naturaleza del trabajo",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-857"
+      ],
+      "ultima_evidencia_fecha": "2026-09-10",
+      "semanas_sin_evidencia_nueva": 11,
+      "que_la_escalaria": "Adopción del marco conceptual por otros labs o consultoras; aparición en informes de gestión del cambio.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-09",
+      "nombre_corto": "Ordenanza de San Mateo (robots + protección laboral)",
+      "primera_aparicion": "2026-09-22",
+      "cluster_origen": "Mercado laboral / regulación local",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-22",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-927",
+        "VTC-957"
+      ],
+      "ultima_evidencia_fecha": "2026-09-17",
+      "semanas_sin_evidencia_nueva": 11,
+      "que_la_escalaria": "Réplica en otros condados o estados de EE.UU.; litigios que la invoquen como precedente.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-10",
+      "nombre_corto": "Disidencia interna en labs de IA por seguridad",
+      "primera_aparicion": "2026-09-28",
+      "cluster_origen": "Contramovilización tecnológica",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1115"
+      ],
+      "ultima_evidencia_fecha": "2026-09-26",
+      "semanas_sin_evidencia_nueva": 10,
+      "que_la_escalaria": "Renuncias similares en otros grandes laboratorios (OpenAI, Anthropic, Meta); cartas abiertas firmadas por empleados en activo; cobertura que vincule estas salidas a decisiones concretas de producto.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-11",
+      "nombre_corto": "Cuántica como frontera adyacente de política industrial laboral",
+      "primera_aparicion": "2026-09-28",
+      "cluster_origen": "Educación y política pública",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1063"
+      ],
+      "ultima_evidencia_fecha": "2026-09-25",
+      "semanas_sin_evidencia_nueva": 10,
+      "que_la_escalaria": "Otros estados o países lanzando iniciativas equivalentes; datos de creación de empleo cuántico verificables (no solo anuncios).",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-12",
+      "nombre_corto": "Escalada del discurso mainstream de riesgo existencial de la IA",
+      "primera_aparicion": "2026-09-28",
+      "cluster_origen": "Gobernanza / percepción pública",
+      "estado_actual": "latente",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-09-28",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1058",
+        "VTC-1059",
+        "VTC-1055",
+        "VTC-1172",
+        "VTC-1602",
+        "VTC-1649",
+        "VTC-1623",
+        "VTC-1843"
+      ],
+      "ultima_evidencia_fecha": "2026-10-27",
+      "semanas_sin_evidencia_nueva": 5,
+      "que_la_escalaria": "Nuevas figuras no técnicas (política, financiera) sumándose a advertencias de riesgo catastrófico; encuestas de opinión pública que muestren cambio de percepción.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-13",
+      "nombre_corto": "Fragmentación del empleo: pluriempleo y ejecutivos fraccionales",
+      "primera_aparicion": "2026-10-05",
+      "cluster_origen": "Naturaleza del trabajo",
+      "estado_actual": "latente",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-10-05",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1138",
+        "VTC-1252",
+        "VTC-1576"
+      ],
+      "ultima_evidencia_fecha": "2026-10-16",
+      "semanas_sin_evidencia_nueva": 7,
+      "que_la_escalaria": "Datos de plataformas de empleo sobre crecimiento de roles fraccionales/por horas; encuestas adicionales que repliquen la cifra del 61% con doble rol.",
+      "nota": "Sin evidencia nueva esta edición (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-15",
+      "nombre_corto": "\"IA performativa\": empleados fingen usarla para complacer a jefes",
+      "primera_aparicion": "2026-10-12",
+      "cluster_origen": "Naturaleza del trabajo",
+      "estado_actual": "muerta",
+      "fuerza_actual": "Débil",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-10-12",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-19",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1387"
+      ],
+      "ultima_evidencia_fecha": "2026-10-08",
+      "semanas_sin_evidencia_nueva": 8,
+      "que_la_escalaria": "Encuestas cuantitativas sobre prevalencia del fenómeno; casos documentados de consecuencias laborales (despidos, evaluaciones) ligados a esta exageración.",
+      "nota": "Pasa a estado 'muerta': ocho ediciones consecutivas sin evidencia nueva (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-16",
+      "nombre_corto": "Resistencia directa a robots: protestas y boicots laborales",
+      "primera_aparicion": "2026-10-26",
+      "cluster_origen": "Contramovilización tecnológica",
+      "estado_actual": "latente",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-10-26",
+          "valor": "Débil"
+        },
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1740",
+        "VTC-1767",
+        "VTC-1913",
+        "VTC-1966",
+        "VTC-1967",
+        "VTC-1983"
+      ],
+      "ultima_evidencia_fecha": "2026-11-01",
+      "semanas_sin_evidencia_nueva": 4,
+      "que_la_escalaria": "Más protestas o acciones directas coordinadas; litigios o cargos penales con sentencia; adopción de la petición de Boston Dynamics por empleados de otras empresas robóticas.",
+      "nota": "Pasa a estado 'latente': cuatro ediciones consecutivas sin evidencia nueva (vacío de cobertura general, ver nota_cobertura)."
+    },
+    {
+      "id_senal": "SD-17",
+      "nombre_corto": "Efecto bumerán: recontratación tras despidos fallidos por IA",
+      "primera_aparicion": "2026-11-02",
+      "cluster_origen": "Naturaleza del trabajo / mercado laboral",
+      "estado_actual": "latente",
+      "fuerza_actual": "Débil↑",
+      "historial_fuerza": [
+        {
+          "periodo": "2026-11-02",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-09",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-16",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-23",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-11-30",
+          "valor": "Débil↑"
+        },
+        {
+          "periodo": "2026-12-07",
+          "valor": "Débil↑"
+        }
+      ],
+      "evidencia_ids": [
+        "VTC-1828",
+        "VTC-1905",
+        "VTC-1941",
+        "VTC-1981"
+      ],
+      "ultima_evidencia_fecha": "2026-11-01",
+      "semanas_sin_evidencia_nueva": 4,
+      "que_la_escalaria": "Datos agregados de recontratación verificables (no solo anécdotas); que el patrón se replique en más del 10% de las empresas que recortaron citando IA; cobertura que cuantifique el coste de la rotación.",
+      "nota": "Pasa a estado 'latente': cuatro ediciones consecutivas sin evidencia nueva (vacío de cobertura general, ver nota_cobertura)."
+    }
+  ],
+  "observaciones_huerfanas": [],
+  "observaciones_priorizadas_fuera_de_registro": "No hubo observaciones nuevas que priorizar esta edición. Ver nota_cobertura para el detalle del vacío de datos."
+}
